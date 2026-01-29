@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Sayali\\DotNetAssignment-main\\StudentManagementSystemWithDatabase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Sayali\\DotNetAssignment-main\\StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase\\Migrations\\20260129072927_newdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentManagementSystemWithDatabase\\Migrations\\20260129072927_newdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A82D999-4D0A-4B8E-9332-45F2DE09D99D}|StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase.csproj|c:\\sayali\\dotnetassignment-main\\studentmanagementsystemwithdatabase\\studentmanagementsystemwithdatabase\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3A82D999-4D0A-4B8E-9332-45F2DE09D99D}|StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase.csproj|solutionrelative:studentmanagementsystemwithdatabase\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A82D999-4D0A-4B8E-9332-45F2DE09D99D}|StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase.csproj|c:\\sayali\\dotnetassignment-main\\studentmanagementsystemwithdatabase\\studentmanagementsystemwithdatabase\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A82D999-4D0A-4B8E-9332-45F2DE09D99D}|StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase.csproj|solutionrelative:studentmanagementsystemwithdatabase\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260129072927_newdb.cs",
+              "DocumentMoniker": "C:\\Sayali\\DotNetAssignment-main\\StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase\\Migrations\\20260129072927_newdb.cs",
+              "RelativeDocumentMoniker": "StudentManagementSystemWithDatabase\\Migrations\\20260129072927_newdb.cs",
+              "ToolTip": "C:\\Sayali\\DotNetAssignment-main\\StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase\\Migrations\\20260129072927_newdb.cs",
+              "RelativeToolTip": "StudentManagementSystemWithDatabase\\Migrations\\20260129072927_newdb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T07:29:27.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Sayali\\DotNetAssignment-main\\StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentManagementSystemWithDatabase\\appsettings.json",
+              "ToolTip": "C:\\Sayali\\DotNetAssignment-main\\StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase\\appsettings.json",
+              "RelativeToolTip": "StudentManagementSystemWithDatabase\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T07:26:52.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Sayali\\DotNetAssignment-main\\StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentManagementSystemWithDatabase\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Sayali\\DotNetAssignment-main\\StudentManagementSystemWithDatabase\\StudentManagementSystemWithDatabase\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentManagementSystemWithDatabase\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T07:13:27.574Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
